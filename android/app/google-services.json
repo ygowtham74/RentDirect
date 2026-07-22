@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "126582197812",
+    "project_id": "rentdirect-54029",
+    "storage_bucket": "rentdirect-54029.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126582197812:android:192465266459077509c461",
+        "android_client_info": {
+          "package_name": "com.renteasy.rent_easy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAraI8NlxPhWMDxJmWnllm7ZPbivvZ-tfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
